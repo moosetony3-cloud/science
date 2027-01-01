@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "SCI-001",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which tissue transports water and mineral salts from the roots to the other parts of a plant?",
+    "options": [
+      "Xylem",
+      "Phloem",
+      "Petal",
+      "Pollen"
+    ],
+    "answer": "Xylem",
+    "explanation": "Xylem carries water and dissolved mineral salts upwards from the roots.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-002",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is the main function of phloem in a plant?",
+    "options": [
+      "To transport food made by the leaves",
+      "To absorb sunlight",
+      "To anchor the plant",
+      "To make seeds"
+    ],
+    "answer": "To transport food made by the leaves",
+    "explanation": "Phloem transports dissolved food substances around the plant.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-003",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which part of a plant absorbs most of the water from the soil?",
+    "options": [
+      "Root hairs",
+      "Flowers",
+      "Fruits",
+      "Buds"
+    ],
+    "answer": "Root hairs",
+    "explanation": "Root hairs provide a large surface area for absorbing water.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-004",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Why are leaves important to most green plants?",
+    "options": [
+      "They make food by photosynthesis",
+      "They absorb minerals directly from air",
+      "They hold the plant in soil",
+      "They produce water"
+    ],
+    "answer": "They make food by photosynthesis",
+    "explanation": "Leaves contain chlorophyll and are the main sites of photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-005",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which condition is needed for photosynthesis?",
+    "options": [
+      "Light",
+      "Complete darkness",
+      "No water",
+      "No carbon dioxide"
+    ],
+    "answer": "Light",
+    "explanation": "Light energy is needed for photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-006",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which tissue transports water and mineral salts from the roots to the other parts of a plant?",
+    "options": [
+      "Xylem",
+      "Phloem",
+      "Petal",
+      "Pollen"
+    ],
+    "answer": "Xylem",
+    "explanation": "Xylem carries water and dissolved mineral salts upwards from the roots.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-007",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is the main function of phloem in a plant?",
+    "options": [
+      "To transport food made by the leaves",
+      "To absorb sunlight",
+      "To anchor the plant",
+      "To make seeds"
+    ],
+    "answer": "To transport food made by the leaves",
+    "explanation": "Phloem transports dissolved food substances around the plant.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-008",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which part of a plant absorbs most of the water from the soil?",
+    "options": [
+      "Root hairs",
+      "Flowers",
+      "Fruits",
+      "Buds"
+    ],
+    "answer": "Root hairs",
+    "explanation": "Root hairs provide a large surface area for absorbing water.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-009",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Why are leaves important to most green plants?",
+    "options": [
+      "They make food by photosynthesis",
+      "They absorb minerals directly from air",
+      "They hold the plant in soil",
+      "They produce water"
+    ],
+    "answer": "They make food by photosynthesis",
+    "explanation": "Leaves contain chlorophyll and are the main sites of photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-010",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which condition is needed for photosynthesis?",
+    "options": [
+      "Light",
+      "Complete darkness",
+      "No water",
+      "No carbon dioxide"
+    ],
+    "answer": "Light",
+    "explanation": "Light energy is needed for photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-011",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which tissue transports water and mineral salts from the roots to the other parts of a plant?",
+    "options": [
+      "Xylem",
+      "Phloem",
+      "Petal",
+      "Pollen"
+    ],
+    "answer": "Xylem",
+    "explanation": "Xylem carries water and dissolved mineral salts upwards from the roots.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-012",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is the main function of phloem in a plant?",
+    "options": [
+      "To transport food made by the leaves",
+      "To absorb sunlight",
+      "To anchor the plant",
+      "To make seeds"
+    ],
+    "answer": "To transport food made by the leaves",
+    "explanation": "Phloem transports dissolved food substances around the plant.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-013",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which part of a plant absorbs most of the water from the soil?",
+    "options": [
+      "Root hairs",
+      "Flowers",
+      "Fruits",
+      "Buds"
+    ],
+    "answer": "Root hairs",
+    "explanation": "Root hairs provide a large surface area for absorbing water.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-014",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Why are leaves important to most green plants?",
+    "options": [
+      "They make food by photosynthesis",
+      "They absorb minerals directly from air",
+      "They hold the plant in soil",
+      "They produce water"
+    ],
+    "answer": "They make food by photosynthesis",
+    "explanation": "Leaves contain chlorophyll and are the main sites of photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-015",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which condition is needed for photosynthesis?",
+    "options": [
+      "Light",
+      "Complete darkness",
+      "No water",
+      "No carbon dioxide"
+    ],
+    "answer": "Light",
+    "explanation": "Light energy is needed for photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-016",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which tissue transports water and mineral salts from the roots to the other parts of a plant?",
+    "options": [
+      "Xylem",
+      "Phloem",
+      "Petal",
+      "Pollen"
+    ],
+    "answer": "Xylem",
+    "explanation": "Xylem carries water and dissolved mineral salts upwards from the roots.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-017",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is the main function of phloem in a plant?",
+    "options": [
+      "To transport food made by the leaves",
+      "To absorb sunlight",
+      "To anchor the plant",
+      "To make seeds"
+    ],
+    "answer": "To transport food made by the leaves",
+    "explanation": "Phloem transports dissolved food substances around the plant.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-018",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which part of a plant absorbs most of the water from the soil?",
+    "options": [
+      "Root hairs",
+      "Flowers",
+      "Fruits",
+      "Buds"
+    ],
+    "answer": "Root hairs",
+    "explanation": "Root hairs provide a large surface area for absorbing water.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-019",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Why are leaves important to most green plants?",
+    "options": [
+      "They make food by photosynthesis",
+      "They absorb minerals directly from air",
+      "They hold the plant in soil",
+      "They produce water"
+    ],
+    "answer": "They make food by photosynthesis",
+    "explanation": "Leaves contain chlorophyll and are the main sites of photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-020",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which condition is needed for photosynthesis?",
+    "options": [
+      "Light",
+      "Complete darkness",
+      "No water",
+      "No carbon dioxide"
+    ],
+    "answer": "Light",
+    "explanation": "Light energy is needed for photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-021",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which tissue transports water and mineral salts from the roots to the other parts of a plant?",
+    "options": [
+      "Xylem",
+      "Phloem",
+      "Petal",
+      "Pollen"
+    ],
+    "answer": "Xylem",
+    "explanation": "Xylem carries water and dissolved mineral salts upwards from the roots.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-022",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is the main function of phloem in a plant?",
+    "options": [
+      "To transport food made by the leaves",
+      "To absorb sunlight",
+      "To anchor the plant",
+      "To make seeds"
+    ],
+    "answer": "To transport food made by the leaves",
+    "explanation": "Phloem transports dissolved food substances around the plant.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-023",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which part of a plant absorbs most of the water from the soil?",
+    "options": [
+      "Root hairs",
+      "Flowers",
+      "Fruits",
+      "Buds"
+    ],
+    "answer": "Root hairs",
+    "explanation": "Root hairs provide a large surface area for absorbing water.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-024",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Why are leaves important to most green plants?",
+    "options": [
+      "They make food by photosynthesis",
+      "They absorb minerals directly from air",
+      "They hold the plant in soil",
+      "They produce water"
+    ],
+    "answer": "They make food by photosynthesis",
+    "explanation": "Leaves contain chlorophyll and are the main sites of photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-025",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which condition is needed for photosynthesis?",
+    "options": [
+      "Light",
+      "Complete darkness",
+      "No water",
+      "No carbon dioxide"
+    ],
+    "answer": "Light",
+    "explanation": "Light energy is needed for photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-026",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which tissue transports water and mineral salts from the roots to the other parts of a plant?",
+    "options": [
+      "Xylem",
+      "Phloem",
+      "Petal",
+      "Pollen"
+    ],
+    "answer": "Xylem",
+    "explanation": "Xylem carries water and dissolved mineral salts upwards from the roots.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-027",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is the main function of phloem in a plant?",
+    "options": [
+      "To transport food made by the leaves",
+      "To absorb sunlight",
+      "To anchor the plant",
+      "To make seeds"
+    ],
+    "answer": "To transport food made by the leaves",
+    "explanation": "Phloem transports dissolved food substances around the plant.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-028",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which part of a plant absorbs most of the water from the soil?",
+    "options": [
+      "Root hairs",
+      "Flowers",
+      "Fruits",
+      "Buds"
+    ],
+    "answer": "Root hairs",
+    "explanation": "Root hairs provide a large surface area for absorbing water.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-029",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Why are leaves important to most green plants?",
+    "options": [
+      "They make food by photosynthesis",
+      "They absorb minerals directly from air",
+      "They hold the plant in soil",
+      "They produce water"
+    ],
+    "answer": "They make food by photosynthesis",
+    "explanation": "Leaves contain chlorophyll and are the main sites of photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-030",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Plant transport",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which condition is needed for photosynthesis?",
+    "options": [
+      "Light",
+      "Complete darkness",
+      "No water",
+      "No carbon dioxide"
+    ],
+    "answer": "Light",
+    "explanation": "Light energy is needed for photosynthesis.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-031",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which organ pumps blood around the human body?",
+    "options": [
+      "Heart",
+      "Lungs",
+      "Stomach",
+      "Kidneys"
+    ],
+    "answer": "Heart",
+    "explanation": "The heart is a muscular organ that pumps blood through blood vessels.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-032",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Where does oxygen enter the blood during breathing?",
+    "options": [
+      "Air sacs in the lungs",
+      "Stomach",
+      "Large intestine",
+      "Windpipe"
+    ],
+    "answer": "Air sacs in the lungs",
+    "explanation": "Gas exchange takes place in the tiny air sacs called alveoli.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-033",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": [
+      "Arteries",
+      "Veins",
+      "Capillaries only",
+      "Airways"
+    ],
+    "answer": "Arteries",
+    "explanation": "Arteries carry blood away from the heart.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-034",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is the main function of red blood cells?",
+    "options": [
+      "Carry oxygen",
+      "Digest food",
+      "Fight gravity",
+      "Produce urine"
+    ],
+    "answer": "Carry oxygen",
+    "explanation": "Red blood cells contain haemoglobin, which binds to oxygen.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-035",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which system breaks down food into simpler substances?",
+    "options": [
+      "Digestive system",
+      "Circulatory system",
+      "Respiratory system",
+      "Skeletal system"
+    ],
+    "answer": "Digestive system",
+    "explanation": "The digestive system breaks food down so nutrients can be absorbed.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-036",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which organ pumps blood around the human body?",
+    "options": [
+      "Heart",
+      "Lungs",
+      "Stomach",
+      "Kidneys"
+    ],
+    "answer": "Heart",
+    "explanation": "The heart is a muscular organ that pumps blood through blood vessels.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-037",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Where does oxygen enter the blood during breathing?",
+    "options": [
+      "Air sacs in the lungs",
+      "Stomach",
+      "Large intestine",
+      "Windpipe"
+    ],
+    "answer": "Air sacs in the lungs",
+    "explanation": "Gas exchange takes place in the tiny air sacs called alveoli.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-038",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": [
+      "Arteries",
+      "Veins",
+      "Capillaries only",
+      "Airways"
+    ],
+    "answer": "Arteries",
+    "explanation": "Arteries carry blood away from the heart.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-039",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is the main function of red blood cells?",
+    "options": [
+      "Carry oxygen",
+      "Digest food",
+      "Fight gravity",
+      "Produce urine"
+    ],
+    "answer": "Carry oxygen",
+    "explanation": "Red blood cells contain haemoglobin, which binds to oxygen.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-040",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which system breaks down food into simpler substances?",
+    "options": [
+      "Digestive system",
+      "Circulatory system",
+      "Respiratory system",
+      "Skeletal system"
+    ],
+    "answer": "Digestive system",
+    "explanation": "The digestive system breaks food down so nutrients can be absorbed.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-041",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which organ pumps blood around the human body?",
+    "options": [
+      "Heart",
+      "Lungs",
+      "Stomach",
+      "Kidneys"
+    ],
+    "answer": "Heart",
+    "explanation": "The heart is a muscular organ that pumps blood through blood vessels.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-042",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Where does oxygen enter the blood during breathing?",
+    "options": [
+      "Air sacs in the lungs",
+      "Stomach",
+      "Large intestine",
+      "Windpipe"
+    ],
+    "answer": "Air sacs in the lungs",
+    "explanation": "Gas exchange takes place in the tiny air sacs called alveoli.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-043",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": [
+      "Arteries",
+      "Veins",
+      "Capillaries only",
+      "Airways"
+    ],
+    "answer": "Arteries",
+    "explanation": "Arteries carry blood away from the heart.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-044",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is the main function of red blood cells?",
+    "options": [
+      "Carry oxygen",
+      "Digest food",
+      "Fight gravity",
+      "Produce urine"
+    ],
+    "answer": "Carry oxygen",
+    "explanation": "Red blood cells contain haemoglobin, which binds to oxygen.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-045",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which system breaks down food into simpler substances?",
+    "options": [
+      "Digestive system",
+      "Circulatory system",
+      "Respiratory system",
+      "Skeletal system"
+    ],
+    "answer": "Digestive system",
+    "explanation": "The digestive system breaks food down so nutrients can be absorbed.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-046",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which organ pumps blood around the human body?",
+    "options": [
+      "Heart",
+      "Lungs",
+      "Stomach",
+      "Kidneys"
+    ],
+    "answer": "Heart",
+    "explanation": "The heart is a muscular organ that pumps blood through blood vessels.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-047",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Where does oxygen enter the blood during breathing?",
+    "options": [
+      "Air sacs in the lungs",
+      "Stomach",
+      "Large intestine",
+      "Windpipe"
+    ],
+    "answer": "Air sacs in the lungs",
+    "explanation": "Gas exchange takes place in the tiny air sacs called alveoli.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-048",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": [
+      "Arteries",
+      "Veins",
+      "Capillaries only",
+      "Airways"
+    ],
+    "answer": "Arteries",
+    "explanation": "Arteries carry blood away from the heart.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-049",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is the main function of red blood cells?",
+    "options": [
+      "Carry oxygen",
+      "Digest food",
+      "Fight gravity",
+      "Produce urine"
+    ],
+    "answer": "Carry oxygen",
+    "explanation": "Red blood cells contain haemoglobin, which binds to oxygen.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-050",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which system breaks down food into simpler substances?",
+    "options": [
+      "Digestive system",
+      "Circulatory system",
+      "Respiratory system",
+      "Skeletal system"
+    ],
+    "answer": "Digestive system",
+    "explanation": "The digestive system breaks food down so nutrients can be absorbed.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-051",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which organ pumps blood around the human body?",
+    "options": [
+      "Heart",
+      "Lungs",
+      "Stomach",
+      "Kidneys"
+    ],
+    "answer": "Heart",
+    "explanation": "The heart is a muscular organ that pumps blood through blood vessels.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-052",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Where does oxygen enter the blood during breathing?",
+    "options": [
+      "Air sacs in the lungs",
+      "Stomach",
+      "Large intestine",
+      "Windpipe"
+    ],
+    "answer": "Air sacs in the lungs",
+    "explanation": "Gas exchange takes place in the tiny air sacs called alveoli.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-053",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": [
+      "Arteries",
+      "Veins",
+      "Capillaries only",
+      "Airways"
+    ],
+    "answer": "Arteries",
+    "explanation": "Arteries carry blood away from the heart.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-054",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is the main function of red blood cells?",
+    "options": [
+      "Carry oxygen",
+      "Digest food",
+      "Fight gravity",
+      "Produce urine"
+    ],
+    "answer": "Carry oxygen",
+    "explanation": "Red blood cells contain haemoglobin, which binds to oxygen.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-055",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which system breaks down food into simpler substances?",
+    "options": [
+      "Digestive system",
+      "Circulatory system",
+      "Respiratory system",
+      "Skeletal system"
+    ],
+    "answer": "Digestive system",
+    "explanation": "The digestive system breaks food down so nutrients can be absorbed.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-056",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which organ pumps blood around the human body?",
+    "options": [
+      "Heart",
+      "Lungs",
+      "Stomach",
+      "Kidneys"
+    ],
+    "answer": "Heart",
+    "explanation": "The heart is a muscular organ that pumps blood through blood vessels.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-057",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Where does oxygen enter the blood during breathing?",
+    "options": [
+      "Air sacs in the lungs",
+      "Stomach",
+      "Large intestine",
+      "Windpipe"
+    ],
+    "answer": "Air sacs in the lungs",
+    "explanation": "Gas exchange takes place in the tiny air sacs called alveoli.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-058",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": [
+      "Arteries",
+      "Veins",
+      "Capillaries only",
+      "Airways"
+    ],
+    "answer": "Arteries",
+    "explanation": "Arteries carry blood away from the heart.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-059",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is the main function of red blood cells?",
+    "options": [
+      "Carry oxygen",
+      "Digest food",
+      "Fight gravity",
+      "Produce urine"
+    ],
+    "answer": "Carry oxygen",
+    "explanation": "Red blood cells contain haemoglobin, which binds to oxygen.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-060",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Human body systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which system breaks down food into simpler substances?",
+    "options": [
+      "Digestive system",
+      "Circulatory system",
+      "Respiratory system",
+      "Skeletal system"
+    ],
+    "answer": "Digestive system",
+    "explanation": "The digestive system breaks food down so nutrients can be absorbed.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-061",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is the process by which liquid water changes into water vapour?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Precipitation",
+      "Freezing"
+    ],
+    "answer": "Evaporation",
+    "explanation": "Evaporation changes liquid water into water vapour.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-062",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What happens during condensation?",
+    "options": [
+      "Water vapour cools and forms tiny liquid droplets",
+      "Water turns into soil",
+      "Ice changes directly into steam",
+      "Rainwater disappears"
+    ],
+    "answer": "Water vapour cools and forms tiny liquid droplets",
+    "explanation": "Condensation occurs when water vapour cools and changes into liquid droplets.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-063",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which is an example of precipitation?",
+    "options": [
+      "Rain falling from clouds",
+      "Water evaporating from a pond",
+      "Puddles drying in sunlight",
+      "Water vapour rising"
+    ],
+    "answer": "Rain falling from clouds",
+    "explanation": "Precipitation is water falling from clouds as rain, snow or other forms.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-064",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What provides most of the energy that drives the water cycle?",
+    "options": [
+      "The Sun",
+      "The Moon",
+      "Wind alone",
+      "Earthquakes"
+    ],
+    "answer": "The Sun",
+    "explanation": "Solar energy causes evaporation and helps drive the water cycle.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-065",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Why do water droplets form on the outside of a cold drink can?",
+    "options": [
+      "Water vapour in the air condenses on the cold surface",
+      "Water leaks through the can",
+      "The drink passes through the metal",
+      "The can produces water"
+    ],
+    "answer": "Water vapour in the air condenses on the cold surface",
+    "explanation": "Air near the cold can cools, causing water vapour to condense.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-066",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is the process by which liquid water changes into water vapour?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Precipitation",
+      "Freezing"
+    ],
+    "answer": "Evaporation",
+    "explanation": "Evaporation changes liquid water into water vapour.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-067",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What happens during condensation?",
+    "options": [
+      "Water vapour cools and forms tiny liquid droplets",
+      "Water turns into soil",
+      "Ice changes directly into steam",
+      "Rainwater disappears"
+    ],
+    "answer": "Water vapour cools and forms tiny liquid droplets",
+    "explanation": "Condensation occurs when water vapour cools and changes into liquid droplets.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-068",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which is an example of precipitation?",
+    "options": [
+      "Rain falling from clouds",
+      "Water evaporating from a pond",
+      "Puddles drying in sunlight",
+      "Water vapour rising"
+    ],
+    "answer": "Rain falling from clouds",
+    "explanation": "Precipitation is water falling from clouds as rain, snow or other forms.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-069",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What provides most of the energy that drives the water cycle?",
+    "options": [
+      "The Sun",
+      "The Moon",
+      "Wind alone",
+      "Earthquakes"
+    ],
+    "answer": "The Sun",
+    "explanation": "Solar energy causes evaporation and helps drive the water cycle.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-070",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Why do water droplets form on the outside of a cold drink can?",
+    "options": [
+      "Water vapour in the air condenses on the cold surface",
+      "Water leaks through the can",
+      "The drink passes through the metal",
+      "The can produces water"
+    ],
+    "answer": "Water vapour in the air condenses on the cold surface",
+    "explanation": "Air near the cold can cools, causing water vapour to condense.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-071",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is the process by which liquid water changes into water vapour?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Precipitation",
+      "Freezing"
+    ],
+    "answer": "Evaporation",
+    "explanation": "Evaporation changes liquid water into water vapour.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-072",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What happens during condensation?",
+    "options": [
+      "Water vapour cools and forms tiny liquid droplets",
+      "Water turns into soil",
+      "Ice changes directly into steam",
+      "Rainwater disappears"
+    ],
+    "answer": "Water vapour cools and forms tiny liquid droplets",
+    "explanation": "Condensation occurs when water vapour cools and changes into liquid droplets.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-073",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which is an example of precipitation?",
+    "options": [
+      "Rain falling from clouds",
+      "Water evaporating from a pond",
+      "Puddles drying in sunlight",
+      "Water vapour rising"
+    ],
+    "answer": "Rain falling from clouds",
+    "explanation": "Precipitation is water falling from clouds as rain, snow or other forms.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-074",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What provides most of the energy that drives the water cycle?",
+    "options": [
+      "The Sun",
+      "The Moon",
+      "Wind alone",
+      "Earthquakes"
+    ],
+    "answer": "The Sun",
+    "explanation": "Solar energy causes evaporation and helps drive the water cycle.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-075",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Why do water droplets form on the outside of a cold drink can?",
+    "options": [
+      "Water vapour in the air condenses on the cold surface",
+      "Water leaks through the can",
+      "The drink passes through the metal",
+      "The can produces water"
+    ],
+    "answer": "Water vapour in the air condenses on the cold surface",
+    "explanation": "Air near the cold can cools, causing water vapour to condense.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-076",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is the process by which liquid water changes into water vapour?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Precipitation",
+      "Freezing"
+    ],
+    "answer": "Evaporation",
+    "explanation": "Evaporation changes liquid water into water vapour.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-077",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What happens during condensation?",
+    "options": [
+      "Water vapour cools and forms tiny liquid droplets",
+      "Water turns into soil",
+      "Ice changes directly into steam",
+      "Rainwater disappears"
+    ],
+    "answer": "Water vapour cools and forms tiny liquid droplets",
+    "explanation": "Condensation occurs when water vapour cools and changes into liquid droplets.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-078",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which is an example of precipitation?",
+    "options": [
+      "Rain falling from clouds",
+      "Water evaporating from a pond",
+      "Puddles drying in sunlight",
+      "Water vapour rising"
+    ],
+    "answer": "Rain falling from clouds",
+    "explanation": "Precipitation is water falling from clouds as rain, snow or other forms.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-079",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What provides most of the energy that drives the water cycle?",
+    "options": [
+      "The Sun",
+      "The Moon",
+      "Wind alone",
+      "Earthquakes"
+    ],
+    "answer": "The Sun",
+    "explanation": "Solar energy causes evaporation and helps drive the water cycle.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-080",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Why do water droplets form on the outside of a cold drink can?",
+    "options": [
+      "Water vapour in the air condenses on the cold surface",
+      "Water leaks through the can",
+      "The drink passes through the metal",
+      "The can produces water"
+    ],
+    "answer": "Water vapour in the air condenses on the cold surface",
+    "explanation": "Air near the cold can cools, causing water vapour to condense.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-081",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is the process by which liquid water changes into water vapour?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Precipitation",
+      "Freezing"
+    ],
+    "answer": "Evaporation",
+    "explanation": "Evaporation changes liquid water into water vapour.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-082",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What happens during condensation?",
+    "options": [
+      "Water vapour cools and forms tiny liquid droplets",
+      "Water turns into soil",
+      "Ice changes directly into steam",
+      "Rainwater disappears"
+    ],
+    "answer": "Water vapour cools and forms tiny liquid droplets",
+    "explanation": "Condensation occurs when water vapour cools and changes into liquid droplets.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-083",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which is an example of precipitation?",
+    "options": [
+      "Rain falling from clouds",
+      "Water evaporating from a pond",
+      "Puddles drying in sunlight",
+      "Water vapour rising"
+    ],
+    "answer": "Rain falling from clouds",
+    "explanation": "Precipitation is water falling from clouds as rain, snow or other forms.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-084",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What provides most of the energy that drives the water cycle?",
+    "options": [
+      "The Sun",
+      "The Moon",
+      "Wind alone",
+      "Earthquakes"
+    ],
+    "answer": "The Sun",
+    "explanation": "Solar energy causes evaporation and helps drive the water cycle.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-085",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Why do water droplets form on the outside of a cold drink can?",
+    "options": [
+      "Water vapour in the air condenses on the cold surface",
+      "Water leaks through the can",
+      "The drink passes through the metal",
+      "The can produces water"
+    ],
+    "answer": "Water vapour in the air condenses on the cold surface",
+    "explanation": "Air near the cold can cools, causing water vapour to condense.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-086",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is the process by which liquid water changes into water vapour?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Precipitation",
+      "Freezing"
+    ],
+    "answer": "Evaporation",
+    "explanation": "Evaporation changes liquid water into water vapour.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-087",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What happens during condensation?",
+    "options": [
+      "Water vapour cools and forms tiny liquid droplets",
+      "Water turns into soil",
+      "Ice changes directly into steam",
+      "Rainwater disappears"
+    ],
+    "answer": "Water vapour cools and forms tiny liquid droplets",
+    "explanation": "Condensation occurs when water vapour cools and changes into liquid droplets.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-088",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which is an example of precipitation?",
+    "options": [
+      "Rain falling from clouds",
+      "Water evaporating from a pond",
+      "Puddles drying in sunlight",
+      "Water vapour rising"
+    ],
+    "answer": "Rain falling from clouds",
+    "explanation": "Precipitation is water falling from clouds as rain, snow or other forms.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-089",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What provides most of the energy that drives the water cycle?",
+    "options": [
+      "The Sun",
+      "The Moon",
+      "Wind alone",
+      "Earthquakes"
+    ],
+    "answer": "The Sun",
+    "explanation": "Solar energy causes evaporation and helps drive the water cycle.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-090",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Water cycle",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Why do water droplets form on the outside of a cold drink can?",
+    "options": [
+      "Water vapour in the air condenses on the cold surface",
+      "Water leaks through the can",
+      "The drink passes through the metal",
+      "The can produces water"
+    ],
+    "answer": "Water vapour in the air condenses on the cold surface",
+    "explanation": "Air near the cold can cools, causing water vapour to condense.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-091",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which part of a flowering plant can develop into a fruit after fertilisation?",
+    "options": [
+      "Ovary",
+      "Petal",
+      "Anther",
+      "Stigma"
+    ],
+    "answer": "Ovary",
+    "explanation": "After fertilisation, the ovary develops into the fruit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-092",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is the function of pollen grains?",
+    "options": [
+      "They contain the male reproductive cells",
+      "They absorb water from soil",
+      "They attract roots",
+      "They form leaves"
+    ],
+    "answer": "They contain the male reproductive cells",
+    "explanation": "Pollen carries the male reproductive cells needed for fertilisation.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-093",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which of these is a way that seeds can be dispersed?",
+    "options": [
+      "By wind",
+      "By photosynthesis",
+      "By digestion in leaves",
+      "By making chlorophyll"
+    ],
+    "answer": "By wind",
+    "explanation": "Some seeds have structures that allow them to be carried by wind.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-094",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is fertilisation?",
+    "options": [
+      "The joining of male and female reproductive cells",
+      "The growth of a leaf",
+      "The movement of water in a stem",
+      "The release of oxygen"
+    ],
+    "answer": "The joining of male and female reproductive cells",
+    "explanation": "Fertilisation occurs when male and female reproductive cells join.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-095",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Why do some flowers have brightly coloured petals?",
+    "options": [
+      "To attract pollinators",
+      "To absorb minerals",
+      "To store water",
+      "To protect roots"
+    ],
+    "answer": "To attract pollinators",
+    "explanation": "Bright petals can attract insects and other pollinators.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-096",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which part of a flowering plant can develop into a fruit after fertilisation?",
+    "options": [
+      "Ovary",
+      "Petal",
+      "Anther",
+      "Stigma"
+    ],
+    "answer": "Ovary",
+    "explanation": "After fertilisation, the ovary develops into the fruit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-097",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is the function of pollen grains?",
+    "options": [
+      "They contain the male reproductive cells",
+      "They absorb water from soil",
+      "They attract roots",
+      "They form leaves"
+    ],
+    "answer": "They contain the male reproductive cells",
+    "explanation": "Pollen carries the male reproductive cells needed for fertilisation.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-098",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which of these is a way that seeds can be dispersed?",
+    "options": [
+      "By wind",
+      "By photosynthesis",
+      "By digestion in leaves",
+      "By making chlorophyll"
+    ],
+    "answer": "By wind",
+    "explanation": "Some seeds have structures that allow them to be carried by wind.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-099",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is fertilisation?",
+    "options": [
+      "The joining of male and female reproductive cells",
+      "The growth of a leaf",
+      "The movement of water in a stem",
+      "The release of oxygen"
+    ],
+    "answer": "The joining of male and female reproductive cells",
+    "explanation": "Fertilisation occurs when male and female reproductive cells join.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-100",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Why do some flowers have brightly coloured petals?",
+    "options": [
+      "To attract pollinators",
+      "To absorb minerals",
+      "To store water",
+      "To protect roots"
+    ],
+    "answer": "To attract pollinators",
+    "explanation": "Bright petals can attract insects and other pollinators.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-101",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which part of a flowering plant can develop into a fruit after fertilisation?",
+    "options": [
+      "Ovary",
+      "Petal",
+      "Anther",
+      "Stigma"
+    ],
+    "answer": "Ovary",
+    "explanation": "After fertilisation, the ovary develops into the fruit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-102",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is the function of pollen grains?",
+    "options": [
+      "They contain the male reproductive cells",
+      "They absorb water from soil",
+      "They attract roots",
+      "They form leaves"
+    ],
+    "answer": "They contain the male reproductive cells",
+    "explanation": "Pollen carries the male reproductive cells needed for fertilisation.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-103",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which of these is a way that seeds can be dispersed?",
+    "options": [
+      "By wind",
+      "By photosynthesis",
+      "By digestion in leaves",
+      "By making chlorophyll"
+    ],
+    "answer": "By wind",
+    "explanation": "Some seeds have structures that allow them to be carried by wind.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-104",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is fertilisation?",
+    "options": [
+      "The joining of male and female reproductive cells",
+      "The growth of a leaf",
+      "The movement of water in a stem",
+      "The release of oxygen"
+    ],
+    "answer": "The joining of male and female reproductive cells",
+    "explanation": "Fertilisation occurs when male and female reproductive cells join.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-105",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Why do some flowers have brightly coloured petals?",
+    "options": [
+      "To attract pollinators",
+      "To absorb minerals",
+      "To store water",
+      "To protect roots"
+    ],
+    "answer": "To attract pollinators",
+    "explanation": "Bright petals can attract insects and other pollinators.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-106",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which part of a flowering plant can develop into a fruit after fertilisation?",
+    "options": [
+      "Ovary",
+      "Petal",
+      "Anther",
+      "Stigma"
+    ],
+    "answer": "Ovary",
+    "explanation": "After fertilisation, the ovary develops into the fruit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-107",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is the function of pollen grains?",
+    "options": [
+      "They contain the male reproductive cells",
+      "They absorb water from soil",
+      "They attract roots",
+      "They form leaves"
+    ],
+    "answer": "They contain the male reproductive cells",
+    "explanation": "Pollen carries the male reproductive cells needed for fertilisation.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-108",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which of these is a way that seeds can be dispersed?",
+    "options": [
+      "By wind",
+      "By photosynthesis",
+      "By digestion in leaves",
+      "By making chlorophyll"
+    ],
+    "answer": "By wind",
+    "explanation": "Some seeds have structures that allow them to be carried by wind.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-109",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is fertilisation?",
+    "options": [
+      "The joining of male and female reproductive cells",
+      "The growth of a leaf",
+      "The movement of water in a stem",
+      "The release of oxygen"
+    ],
+    "answer": "The joining of male and female reproductive cells",
+    "explanation": "Fertilisation occurs when male and female reproductive cells join.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-110",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Why do some flowers have brightly coloured petals?",
+    "options": [
+      "To attract pollinators",
+      "To absorb minerals",
+      "To store water",
+      "To protect roots"
+    ],
+    "answer": "To attract pollinators",
+    "explanation": "Bright petals can attract insects and other pollinators.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-111",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which part of a flowering plant can develop into a fruit after fertilisation?",
+    "options": [
+      "Ovary",
+      "Petal",
+      "Anther",
+      "Stigma"
+    ],
+    "answer": "Ovary",
+    "explanation": "After fertilisation, the ovary develops into the fruit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-112",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is the function of pollen grains?",
+    "options": [
+      "They contain the male reproductive cells",
+      "They absorb water from soil",
+      "They attract roots",
+      "They form leaves"
+    ],
+    "answer": "They contain the male reproductive cells",
+    "explanation": "Pollen carries the male reproductive cells needed for fertilisation.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-113",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which of these is a way that seeds can be dispersed?",
+    "options": [
+      "By wind",
+      "By photosynthesis",
+      "By digestion in leaves",
+      "By making chlorophyll"
+    ],
+    "answer": "By wind",
+    "explanation": "Some seeds have structures that allow them to be carried by wind.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-114",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is fertilisation?",
+    "options": [
+      "The joining of male and female reproductive cells",
+      "The growth of a leaf",
+      "The movement of water in a stem",
+      "The release of oxygen"
+    ],
+    "answer": "The joining of male and female reproductive cells",
+    "explanation": "Fertilisation occurs when male and female reproductive cells join.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-115",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Why do some flowers have brightly coloured petals?",
+    "options": [
+      "To attract pollinators",
+      "To absorb minerals",
+      "To store water",
+      "To protect roots"
+    ],
+    "answer": "To attract pollinators",
+    "explanation": "Bright petals can attract insects and other pollinators.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-116",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which part of a flowering plant can develop into a fruit after fertilisation?",
+    "options": [
+      "Ovary",
+      "Petal",
+      "Anther",
+      "Stigma"
+    ],
+    "answer": "Ovary",
+    "explanation": "After fertilisation, the ovary develops into the fruit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-117",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is the function of pollen grains?",
+    "options": [
+      "They contain the male reproductive cells",
+      "They absorb water from soil",
+      "They attract roots",
+      "They form leaves"
+    ],
+    "answer": "They contain the male reproductive cells",
+    "explanation": "Pollen carries the male reproductive cells needed for fertilisation.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-118",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which of these is a way that seeds can be dispersed?",
+    "options": [
+      "By wind",
+      "By photosynthesis",
+      "By digestion in leaves",
+      "By making chlorophyll"
+    ],
+    "answer": "By wind",
+    "explanation": "Some seeds have structures that allow them to be carried by wind.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-119",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is fertilisation?",
+    "options": [
+      "The joining of male and female reproductive cells",
+      "The growth of a leaf",
+      "The movement of water in a stem",
+      "The release of oxygen"
+    ],
+    "answer": "The joining of male and female reproductive cells",
+    "explanation": "Fertilisation occurs when male and female reproductive cells join.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-120",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Reproduction in plants and animals",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Why do some flowers have brightly coloured petals?",
+    "options": [
+      "To attract pollinators",
+      "To absorb minerals",
+      "To store water",
+      "To protect roots"
+    ],
+    "answer": "To attract pollinators",
+    "explanation": "Bright petals can attract insects and other pollinators.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-121",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which material is a good electrical conductor?",
+    "options": [
+      "Copper",
+      "Rubber",
+      "Plastic",
+      "Dry wood"
+    ],
+    "answer": "Copper",
+    "explanation": "Copper allows electric current to pass through easily.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-122",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What happens when a switch in a simple circuit is open?",
+    "options": [
+      "The circuit is broken and current does not flow",
+      "The bulb becomes brighter",
+      "The battery makes more energy",
+      "The wires disappear"
+    ],
+    "answer": "The circuit is broken and current does not flow",
+    "explanation": "An open switch creates a gap in the circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-123",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is the function of a battery in a simple circuit?",
+    "options": [
+      "It provides electrical energy",
+      "It prevents current from flowing",
+      "It changes wire into metal",
+      "It stores light"
+    ],
+    "answer": "It provides electrical energy",
+    "explanation": "A battery supplies the energy that drives current through a circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-124",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which combination is needed for a bulb to light in a simple circuit?",
+    "options": [
+      "A complete circuit and a working cell",
+      "A broken wire and an open switch",
+      "Only a plastic ruler",
+      "A disconnected battery"
+    ],
+    "answer": "A complete circuit and a working cell",
+    "explanation": "The circuit must be complete and have a source of electrical energy.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-125",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Why are electrical wires usually covered with plastic?",
+    "options": [
+      "Plastic is an electrical insulator",
+      "Plastic is a strong conductor",
+      "Plastic creates electricity",
+      "Plastic attracts current"
+    ],
+    "answer": "Plastic is an electrical insulator",
+    "explanation": "The plastic coating helps prevent electric shocks and short circuits.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-126",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which material is a good electrical conductor?",
+    "options": [
+      "Copper",
+      "Rubber",
+      "Plastic",
+      "Dry wood"
+    ],
+    "answer": "Copper",
+    "explanation": "Copper allows electric current to pass through easily.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-127",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What happens when a switch in a simple circuit is open?",
+    "options": [
+      "The circuit is broken and current does not flow",
+      "The bulb becomes brighter",
+      "The battery makes more energy",
+      "The wires disappear"
+    ],
+    "answer": "The circuit is broken and current does not flow",
+    "explanation": "An open switch creates a gap in the circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-128",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is the function of a battery in a simple circuit?",
+    "options": [
+      "It provides electrical energy",
+      "It prevents current from flowing",
+      "It changes wire into metal",
+      "It stores light"
+    ],
+    "answer": "It provides electrical energy",
+    "explanation": "A battery supplies the energy that drives current through a circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-129",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which combination is needed for a bulb to light in a simple circuit?",
+    "options": [
+      "A complete circuit and a working cell",
+      "A broken wire and an open switch",
+      "Only a plastic ruler",
+      "A disconnected battery"
+    ],
+    "answer": "A complete circuit and a working cell",
+    "explanation": "The circuit must be complete and have a source of electrical energy.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-130",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Why are electrical wires usually covered with plastic?",
+    "options": [
+      "Plastic is an electrical insulator",
+      "Plastic is a strong conductor",
+      "Plastic creates electricity",
+      "Plastic attracts current"
+    ],
+    "answer": "Plastic is an electrical insulator",
+    "explanation": "The plastic coating helps prevent electric shocks and short circuits.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-131",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which material is a good electrical conductor?",
+    "options": [
+      "Copper",
+      "Rubber",
+      "Plastic",
+      "Dry wood"
+    ],
+    "answer": "Copper",
+    "explanation": "Copper allows electric current to pass through easily.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-132",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What happens when a switch in a simple circuit is open?",
+    "options": [
+      "The circuit is broken and current does not flow",
+      "The bulb becomes brighter",
+      "The battery makes more energy",
+      "The wires disappear"
+    ],
+    "answer": "The circuit is broken and current does not flow",
+    "explanation": "An open switch creates a gap in the circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-133",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is the function of a battery in a simple circuit?",
+    "options": [
+      "It provides electrical energy",
+      "It prevents current from flowing",
+      "It changes wire into metal",
+      "It stores light"
+    ],
+    "answer": "It provides electrical energy",
+    "explanation": "A battery supplies the energy that drives current through a circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-134",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which combination is needed for a bulb to light in a simple circuit?",
+    "options": [
+      "A complete circuit and a working cell",
+      "A broken wire and an open switch",
+      "Only a plastic ruler",
+      "A disconnected battery"
+    ],
+    "answer": "A complete circuit and a working cell",
+    "explanation": "The circuit must be complete and have a source of electrical energy.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-135",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Why are electrical wires usually covered with plastic?",
+    "options": [
+      "Plastic is an electrical insulator",
+      "Plastic is a strong conductor",
+      "Plastic creates electricity",
+      "Plastic attracts current"
+    ],
+    "answer": "Plastic is an electrical insulator",
+    "explanation": "The plastic coating helps prevent electric shocks and short circuits.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-136",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which material is a good electrical conductor?",
+    "options": [
+      "Copper",
+      "Rubber",
+      "Plastic",
+      "Dry wood"
+    ],
+    "answer": "Copper",
+    "explanation": "Copper allows electric current to pass through easily.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-137",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What happens when a switch in a simple circuit is open?",
+    "options": [
+      "The circuit is broken and current does not flow",
+      "The bulb becomes brighter",
+      "The battery makes more energy",
+      "The wires disappear"
+    ],
+    "answer": "The circuit is broken and current does not flow",
+    "explanation": "An open switch creates a gap in the circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-138",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What is the function of a battery in a simple circuit?",
+    "options": [
+      "It provides electrical energy",
+      "It prevents current from flowing",
+      "It changes wire into metal",
+      "It stores light"
+    ],
+    "answer": "It provides electrical energy",
+    "explanation": "A battery supplies the energy that drives current through a circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-139",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Which combination is needed for a bulb to light in a simple circuit?",
+    "options": [
+      "A complete circuit and a working cell",
+      "A broken wire and an open switch",
+      "Only a plastic ruler",
+      "A disconnected battery"
+    ],
+    "answer": "A complete circuit and a working cell",
+    "explanation": "The circuit must be complete and have a source of electrical energy.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-140",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Why are electrical wires usually covered with plastic?",
+    "options": [
+      "Plastic is an electrical insulator",
+      "Plastic is a strong conductor",
+      "Plastic creates electricity",
+      "Plastic attracts current"
+    ],
+    "answer": "Plastic is an electrical insulator",
+    "explanation": "The plastic coating helps prevent electric shocks and short circuits.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-141",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which material is a good electrical conductor?",
+    "options": [
+      "Copper",
+      "Rubber",
+      "Plastic",
+      "Dry wood"
+    ],
+    "answer": "Copper",
+    "explanation": "Copper allows electric current to pass through easily.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-142",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What happens when a switch in a simple circuit is open?",
+    "options": [
+      "The circuit is broken and current does not flow",
+      "The bulb becomes brighter",
+      "The battery makes more energy",
+      "The wires disappear"
+    ],
+    "answer": "The circuit is broken and current does not flow",
+    "explanation": "An open switch creates a gap in the circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-143",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "What is the function of a battery in a simple circuit?",
+    "options": [
+      "It provides electrical energy",
+      "It prevents current from flowing",
+      "It changes wire into metal",
+      "It stores light"
+    ],
+    "answer": "It provides electrical energy",
+    "explanation": "A battery supplies the energy that drives current through a circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-144",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Which combination is needed for a bulb to light in a simple circuit?",
+    "options": [
+      "A complete circuit and a working cell",
+      "A broken wire and an open switch",
+      "Only a plastic ruler",
+      "A disconnected battery"
+    ],
+    "answer": "A complete circuit and a working cell",
+    "explanation": "The circuit must be complete and have a source of electrical energy.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-145",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "Why are electrical wires usually covered with plastic?",
+    "options": [
+      "Plastic is an electrical insulator",
+      "Plastic is a strong conductor",
+      "Plastic creates electricity",
+      "Plastic attracts current"
+    ],
+    "answer": "Plastic is an electrical insulator",
+    "explanation": "The plastic coating helps prevent electric shocks and short circuits.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-146",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which material is a good electrical conductor?",
+    "options": [
+      "Copper",
+      "Rubber",
+      "Plastic",
+      "Dry wood"
+    ],
+    "answer": "Copper",
+    "explanation": "Copper allows electric current to pass through easily.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-147",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "What happens when a switch in a simple circuit is open?",
+    "options": [
+      "The circuit is broken and current does not flow",
+      "The bulb becomes brighter",
+      "The battery makes more energy",
+      "The wires disappear"
+    ],
+    "answer": "The circuit is broken and current does not flow",
+    "explanation": "An open switch creates a gap in the circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-148",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Easy",
+    "type": "mcq",
+    "question": "What is the function of a battery in a simple circuit?",
+    "options": [
+      "It provides electrical energy",
+      "It prevents current from flowing",
+      "It changes wire into metal",
+      "It stores light"
+    ],
+    "answer": "It provides electrical energy",
+    "explanation": "A battery supplies the energy that drives current through a circuit.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-149",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Medium",
+    "type": "mcq",
+    "question": "Which combination is needed for a bulb to light in a simple circuit?",
+    "options": [
+      "A complete circuit and a working cell",
+      "A broken wire and an open switch",
+      "Only a plastic ruler",
+      "A disconnected battery"
+    ],
+    "answer": "A complete circuit and a working cell",
+    "explanation": "The circuit must be complete and have a source of electrical energy.",
+    "marks": 1
+  },
+  {
+    "id": "SCI-150",
+    "subject": "Science",
+    "level": "Primary 5",
+    "topic": "Electrical systems",
+    "difficulty": "Hard",
+    "type": "mcq",
+    "question": "Why are electrical wires usually covered with plastic?",
+    "options": [
+      "Plastic is an electrical insulator",
+      "Plastic is a strong conductor",
+      "Plastic creates electricity",
+      "Plastic attracts current"
+    ],
+    "answer": "Plastic is an electrical insulator",
+    "explanation": "The plastic coating helps prevent electric shocks and short circuits.",
+    "marks": 1
+  }
+]
